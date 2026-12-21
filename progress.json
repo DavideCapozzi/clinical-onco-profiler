@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "title": "clinical-onco-profiler",
+  "phase": "manuscript submission formatting",
+  "updated": "2026-12-21",
+  "milestones": [
+    {
+      "name": "analysis pipeline and final run",
+      "status": "done",
+      "weight": 3
+    },
+    {
+      "name": "submission package for the first target journal",
+      "status": "done",
+      "weight": 1
+    },
+    {
+      "name": "submission package for the new target journal",
+      "status": "active",
+      "weight": 1
+    },
+    {
+      "name": "PI answers applied and manuscript submitted",
+      "status": "todo",
+      "weight": 2
+    }
+  ],
+  "next": [
+    "Apply the PI answers (author degrees, emails, data statement, AI statement) with the kit scripts",
+    "Add the comparison with the group's earlier paper to the Discussion, if the PI agrees",
+    "Visual check of both Word files in Word, then the EndNote citation update last"
+  ],
+  "handoff": {
+    "goal": "Apply the PI's answers to the open items in the new journal package and rebuild it",
+    "done_when": "bash manuscript/submission_cancer_2026-12/scripts/run_all.sh | grep -c 'unlogged: 0'  # expect 1",
+    "budget": 65,
+    "read": [
+      "manuscript/submission_cancer_2026-12/PI_REVIEW.md:C",
+      "manuscript/submission_cancer_2026-12/CHECKS.md"
+    ],
+    "skip": "guide rules already checked in CHECKS.md; the figure files of both packages (fixed and identical)"
+  },
+  "decisions": [
+    {
+      "id": "Q1",
+      "question": "Data availability wording",
+      "options": [
+        "available from the corresponding author on reasonable request",
+        "controlled-access repository deposit"
+      ],
+      "due": null,
+      "answer": null
+    },
+    {
+      "id": "Q2",
+      "question": "Declare the use of AI tools in the Methods?",
+      "options": [
+        "yes, describe the use",
+        "no"
+      ],
+      "due": null,
+      "answer": null
+    },
+    {
+      "id": "Q3",
+      "question": "Add an optional plain-language summary?",
+      "options": [
+        "yes",
+        "no"
+      ],
+      "due": null,
+      "answer": null
+    }
+  ]
+}
